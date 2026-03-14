@@ -1,0 +1,44 @@
+Introdução ao projeto
+
+Seja bem-vindo ao último checkpoint da trilha Primeiros Passos. O objetivo deste checkpoint é certificar que você é capaz de:
+
+    Criar uma landing simples, com tags básicas HTML e CSS.
+
+A missão
+
+O seu objetivo nesse checkpoint é:
+
+    Construir landing page simples para um comércio local hipotético;
+
+Requisitos do projeto
+
+O projeto possui alguns requisitos que podem ser vistos abaixo
+
+Requisitos
+
+    Utilize os conhecimentos adquiridos até aqui para construir uma landing page simples para um comércio local fictício.
+    Utilize a mesma estrutura do projeto "Site para imobiliária", desenvolvido na missão anterior.
+    Sugerimos que o negócio fictício seja um dos tipos abaixo:
+        Salão de beleza
+        Barbearia
+        Petshop
+        Clínicas
+        Serviços de aluguel
+        Agências
+        Pousadas
+        Ou qualquer outro que tenha atendimento ao público e possível agendamento
+    O site deve seguir a mesma estrutura do projeto "Site para imobiliária".
+    O site deve possuir cinco seções:
+        Topo
+        Área principal
+        Serviços
+        Sobre nós
+        Contato
+    Publique uma logomarca no topo do site
+    O site deve possuir um topo com links de navegação internos.
+    Insira imagens nas seções "Área principal" e "Sobre nós".
+    Alterne as cores de fundo entre as seções, conforme foi feito no projeto "Imobiliária"
+    A seção "Contato" deve possuir um mapa do Google Maps
+
+
+LINK do protótipo de baixa fidelidade: https://www.devmedia.com.br/arquivos/Artigos/44298/Wireframe.png

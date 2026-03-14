@@ -1,0 +1,453 @@
+
+/* Desktop */ 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container-header{
+    margin: 0 auto;
+    text-align: center;
+    background-color: #1c1c1c;
+    padding: 1rem;
+}
+
+body {
+    background-color: #ddd;
+}
+
+.container-header .nav-bar-header img {
+    text-align: center;
+    max-width: 90%;
+    width: 20vh;
+    border-radius: 12px;
+    margin-bottom: 1.2rem;
+    cursor: pointer;
+}
+
+.container-header .nav-bar-header a, ul, li {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-decoration: none;
+    list-style-type: none;
+    text-transform: uppercase;
+    font-size: 1.3rem;
+    color: #f3f3f3;
+    font-weight: bold;
+    margin: 0.8rem 0.5rem;
+}
+
+.container-header .nav-bar-header a {
+    padding: 0.8rem;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.container-header .nav-bar-header a:hover {
+    background-color: #ffc041;
+    color: #222;
+}
+
+
+.container-sobre{
+    margin: 6rem auto;
+    text-align:center;
+    max-width: 100%;
+    background-color: #222;
+    padding: 3rem;
+
+}
+
+.container-sobre h1 {
+    color: #f3f3f3;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+.container-sobre h2 {
+    color: #ffc041;
+    font-size: 1.4rem;
+    margin: 1rem auto;
+}
+
+.container-sobre .sobre-img img {
+    max-width: 90%;
+    width: 65%;
+    border-radius: 8px;
+    margin-bottom: 1.2rem;
+    transition: box-shadow 0.3s;
+}
+
+
+
+.container-sobre .sobre-img img:hover {
+    box-shadow: 3px 3px 10px 3px #999;
+}
+
+.container-sobre .sobre-img  p {
+    font-size: 1.4rem;
+    color: #888;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+    
+}
+
+.container-sobre .sobre-img p span {
+    color: #be943f;
+    font-weight: bold;
+    
+}
+
+.container-sobre  a {
+    text-decoration: none;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #be943f;
+    background-color: #f3f3f3;
+    padding: 0.8rem;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+    
+}
+
+.container-sobre  a:hover {
+    background-color: #be943f;
+    color: #222;
+}
+
+.servicos {
+    margin: 3rem auto;
+    text-align: center;
+    max-width: 100%;
+    background-color: #be943f;
+    padding: 3rem;
+}
+
+.servicos h2 {
+    font-size: 1.4rem;
+    color: #222;
+    text-transform: uppercase;
+    margin: 1rem auto;
+}
+
+.servicos p {
+    font-size: 1.4rem;
+    color: #444;
+    line-height: 2rem;
+    font-weight: bold;
+}
+
+.servicos p span {
+    color: #ddd;
+    font-weight: bold;
+}
+ 
+.servicos  ul li a {
+    list-style-type: none;
+    text-decoration: none;
+    color: #222;
+    
+}
+
+.servicos  a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.servicos .container-servicos{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.servicos .container-servicos div {
+    padding: 3rem;
+    margin: 2rem 2rem;
+}
+
+
+.servicos .card-amarelo {
+    background-color: #222;
+    box-shadow: 5px 5px 10px 5px  #ddd;
+}
+
+.servicos .card-amarelo a {
+    color: #f3f3f3;
+    
+}
+
+.servicos .card-branco {
+    background-color: #f3f3f3;
+    box-shadow: 5px 5px 10px 5px  #ddd;
+}
+
+.servicos .card-branco a {
+    color: #be943f;
+}
+ 
+
+.depoimentos {
+    margin: 3rem auto;
+    text-align: center;
+    max-width: 100%;
+    background-color: #222;
+    padding: 3rem;
+}
+
+.depoimentos  div {
+    margin: 1rem auto;
+    padding: 1.5rem;
+    background: #be943f;
+    border-radius: 12px;
+    max-width: 90%;
+    width: 65%;
+}
+
+.depoimentos img {
+    margin: 1rem auto;
+    max-width: 90%;
+    width: 35%;
+    border-radius: 50%;
+}
+
+.depoimentos  h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.2rem;
+    text-transform: uppercase;
+    color: #f3f3f3;
+}
+
+.depoimentos h3 {
+    font-size: 2rem;
+    color: #f3f3f3;
+}
+
+
+.depoimentos p {
+    line-height: 2rem;
+    color: #ddd;
+    font-size: 1.8rem;
+    padding: 0.8rem;
+    background-color: #f3f3f3;
+    color: #222;
+    border-radius: 8px;
+}
+
+.depoimentos .avaliacao-cliente {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background-color: #f3f3f3;
+    border-radius: 8px;
+}
+
+.depoimentos .avaliacao-cliente span {
+    font-weight: bold;
+    color: #222;
+}
+
+.contato {
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 6rem;
+    background-color: #222;
+    padding: 3rem;
+}
+
+.contato iframe {
+    width: 95%;
+    height: 300px;
+    max-width: 90%;
+    margin-top: 1.2rem;
+}
+
+.contato  .contatar{
+    
+    background-color: #f3f3f3;
+    color: #222;
+    border-radius: 12px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.contato  .contatar a {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    color: #be943f;
+    
+}
+
+.contato  a {
+    text-decoration: none;
+    margin: 1rem 1rem;
+    font-weight: bold;
+    font-size: 1.3rem;
+
+}
+
+.contato #whatsapp-cor {
+    color: #4bc73b;
+}
+
+.contato #facebook-cor {
+    color: #1873eb;
+} 
+
+.contato #instagram-cor{
+    color: #8442a9;
+}
+
+/* Tablets */ 
+
+@media(max-width: 900px) {
+   .servicos  a {
+        font-size: 1.1rem;
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    .servicos .container-servicos{
+        display: flex;
+        flex-direction: column;
+        
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 8px;
+    }
+
+    .container-servicos div {
+        border-radius: 8px;
+        width: 90%;
+        padding: 3rem;
+        max-width: 90%;
+    }
+
+    .depoimentos img {
+        margin: 1rem auto;
+        max-width: 90%;
+        width: 50%;
+        border-radius: 50%;
+    }
+}
+
+/* Mobile First */ 
+
+@media(max-width: 768px) {
+
+    
+    .container-header .nav-bar-header a, ul, li {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .container-sobre .sobre-img img {
+        max-width: 90%;
+        width: 85%;
+        border-radius: 8px;
+        margin-bottom: 1.2rem;
+        transition: box-shadow 0.3s;
+    }
+
+    
+    .servicos  a {
+        font-size: 1.1rem;
+        text-decoration: none;
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    .servicos .container-servicos{
+        display: flex;
+        flex-direction: column;
+        
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 8px;
+        
+    }
+
+    .container-servicos div {
+        border-radius: 8px;
+        width: 90%;
+        max-width: 90%;
+    }
+
+    .depoimentos {
+        margin: 3rem auto;
+        text-align: center;
+        max-width: 100%;
+        background-color: #222;
+        padding: 3rem;
+    }
+
+    .depoimentos  div {
+        margin: 1rem auto;
+        padding: 1.5rem;
+        background: #be943f;
+        border-radius: 12px;
+        max-width: 90%;
+        width: 90%;
+    }
+
+    .depoimentos img {
+        margin: 1rem auto;
+        max-width: 90%;
+        width: 50%;
+        border-radius: 50%;
+    }
+
+    .depoimentos  h2 {
+        font-size: 1.8rem;
+        margin-bottom: 1.2rem;
+        text-transform: uppercase;
+        color: #f3f3f3;
+    }
+
+    .depoimentos h3 {
+        font-size: 2rem;
+        color: #f3f3f3;
+    }
+
+
+    .depoimentos p {
+        line-height: 2rem;
+        color: #ddd;
+        font-size: 1.8rem;
+        padding: 0.8rem;
+        background-color: #f3f3f3;
+        color: #222;
+        border-radius: 8px;
+    }
+
+    .depoimentos .avaliacao-cliente {
+        margin-top: 1rem;
+        padding: 0.8rem;
+        background-color: #f3f3f3;
+        border-radius: 8px;
+    }
+
+    .depoimentos .avaliacao-cliente span {
+        font-weight: bold;
+        color: #222;
+    }
+
+    .contato  .contatar a {
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.6rem;
+        text-transform: uppercase;
+        color: #be943f;
+    
+    }
+
+}
